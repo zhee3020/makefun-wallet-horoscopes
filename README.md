@@ -1,0 +1,1 @@
+# makefun-wallet-horoscopes
